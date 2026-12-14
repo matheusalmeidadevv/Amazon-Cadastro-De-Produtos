@@ -36,7 +36,7 @@ Não precisa instalar nada. É só:
 
 1. Baixe ou clone o repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+   git clone https://github.com/matheusalmeidadevv/Amazon-Cadastro-De-Produtos.git
    ```
 2. Abra a pasta do projeto.
 3. Dê dois cliques no arquivo `index.html` para abrir no navegador.
